@@ -1,0 +1,10 @@
+{
+  "name": "Folio — UPSC Study Notebook",
+  "short_name": "Folio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#17251f",
+  "theme_color": "#17251f",
+  "orientation": "any",
+  "description": "An endless, offline-ready notebook for UPSC notes and revision."
+}
